@@ -79,7 +79,6 @@ const STACK = [
         </h3>
         <div class="flex flex-wrap gap-2 mb-6">
             {STACK.map(tag => (
-                /*<span class={`flex items-center gap-x-2 px-3 py-1 rounded-full text-xs font-medium border border-white/10 ${tag.class}`}>*/
                 <span class={`flex items-center gap-x-2 px-3 py-1 rounded-full text-xs font-medium border border-white/10 transition hover:scale-105 hover:border-white/20 ${tag.class}`}>
                     <span class="size-4 [&>svg]:w-full [&>svg]:h-full" set:html={tag.icon} />
                     {tag.name}

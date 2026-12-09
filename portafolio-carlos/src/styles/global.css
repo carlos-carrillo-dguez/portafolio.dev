@@ -1,6 +1,5 @@
 
 @import "tailwindcss";
-/* @custom-variant */
 @theme {
   --color-principal: #ffffff;
   --font-sans: 'Rubik Variable', system-ui, sans-serif;
@@ -65,31 +64,6 @@ body {
   opacity: 1;
 }
 
-/*
-.movimientoRaton {
-  position: relative;
-  isolation: isolate;
-}
-
-.movimientoRaton::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: 0.5rem;
-  opacity: 0;
-  transition: opacity 0.3s ease;
-  pointer-events: none;
-  background: radial-gradient(
-    400px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
-    rgba(255, 255, 255, 0.06), 
-    transparent 40%
-  );
-}
-
-.movimientoRaton:hover::before {
-  opacity: 1;
-}
-*/
 @media (prefers-reduced-motion: reduce){
   html {
     scroll-behavior: smooth;
